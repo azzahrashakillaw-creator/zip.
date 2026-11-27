@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Sunny Glow -->
+    <path
+        android:fillColor="#44FFF59D"
+        android:pathData="M60,16 A44,44 0 1,1 59.9,16 Z" />
+
+    <!-- Cute Yellow Body & Hands -->
+    <path
+        android:fillColor="#FFFFE066"
+        android:strokeColor="#FF1E293B"
+        android:strokeWidth="2.5"
+        android:pathData="M39,72 C39,62 81,62 81,72 L83,102 C83,108 37,108 37,102 Z" />
+    <path
+        android:fillColor="#FFFFE066"
+        android:strokeColor="#FF1E293B"
+        android:strokeWidth="2.2"
+        android:pathData="M28,78 C25,70 36,68 40,75 L39,88 C33,91 29,85 28,78 Z" />
+    <path
+        android:fillColor="#FFFFE066"
+        android:strokeColor="#FF1E293B"
+        android:strokeWidth="2.2"
+        android:pathData="M92,78 C95,70 84,68 80,75 L81,88 C87,91 91,85 92,78 Z" />
+
+    <!-- Navy Blue Bunny-Ear Tamagotchi Cap -->
+    <path
+        android:fillColor="#FF1E3A8A"
+        android:strokeColor="#FF0F172A"
+        android:strokeWidth="2.5"
+        android:pathData="M34,36 C30,18 44,12 52,26 L56,34 L64,34 L68,26 C76,12 90,18 86,36 L88,48 C88,52 32,52 32,48 Z" />
+
+    <!-- Cap Gloss Highlight -->
+    <path
+        android:fillColor="#5593C5FD"
+        android:pathData="M39,24 C42,19 46,20 48,25 C46,28 41,28 39,24 Z" />
+
+    <!-- Cream Face -->
+    <path
+        android:fillColor="#FFFFFBEB"
+        android:strokeColor="#FF1E293B"
+        android:strokeWidth="2.5"
+        android:pathData="M60,36 C77,36 86,46 86,58 C86,70 76,78 60,78 C44,78 34,70 34,58 C34,46 43,36 60,36 Z" />
+
+    <!-- Big Expressive Eyes -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M48,50 A4.5,6 0 1,1 47.9,50 Z" />
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M72,50 A4.5,6 0 1,1 71.9,50 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M46.5,52 A1.8,1.8 0 1,1 46.4,52 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70.5,52 A1.8,1.8 0 1,1 70.4,52 Z" />
+
+    <!-- Rosy Cheeks -->
+    <path
+        android:fillColor="#FFFF77B7"
+        android:pathData="M40,62 A4.5,3 0 1,1 39.9,62 Z" />
+    <path
+        android:fillColor="#FFFF77B7"
+        android:pathData="M80,62 A4.5,3 0 1,1 79.9,62 Z" />
+
+    <!-- Cheerful Smile -->
+    <path
+        android:strokeColor="#FF1E293B"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,63 Q60,69 66,63" />
+
+    <!-- Heart Badge on Belly -->
+    <path
+        android:fillColor="#FFEC4899"
+        android:pathData="M60,94 L53,87 C50,84 53,79 57,81 L60,84 L63,81 C67,79 70,84 67,87 Z" />
+
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,28 L22,34 L28,36 L22,38 L20,44 L18,38 L12,36 L18,34 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M100,24 L102,29 L107,31 L102,33 L100,38 L98,33 L93,31 L98,29 Z" />
+</vector>

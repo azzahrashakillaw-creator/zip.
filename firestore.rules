@@ -1,0 +1,141 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+             (!('email' in data) || (data.email is string && data.email.size() <= 120)) &&
+             (!('bioNickname' in data) || (data.bioNickname is string && data.bioNickname.size() <= 80)) &&
+             (!('bioSchool' in data) || (data.bioSchool is string && data.bioSchool.size() <= 120)) &&
+             (!('bioHobbies' in data) || (data.bioHobbies is string && data.bioHobbies.size() <= 240)) &&
+             (!('bioFavoriteColors' in data) || (data.bioFavoriteColors is string && data.bioFavoriteColors.size() <= 120)) &&
+             (!('bioDevice' in data) || (data.bioDevice is string && data.bioDevice.size() <= 120)) &&
+             (!('bioFoodDrink' in data) || (data.bioFoodDrink is string && data.bioFoodDrink.size() <= 200)) &&
+             (!('bioMotto' in data) || (data.bioMotto is string && data.bioMotto.size() <= 240)) &&
+             data.screenTheme is string && data.screenTheme in ['TERANG', 'GELAP', 'FRUTIG_JUMINOCORE', 'WALLPAPER_25_SURAT'] &&
+             data.brioRgbIndex is int && data.brioRgbIndex >= 0 && data.brioRgbIndex <= 10 &&
+             data.droneModeIndex is int && data.droneModeIndex >= 0 && data.droneModeIndex <= 10 &&
+             data.loveCounter is int && data.loveCounter >= 0 && data.loveCounter <= 1000000 &&
+             data.masteredSurahs is list && data.masteredSurahs.size() <= 30 &&
+             (data.masteredSurahs.size() == 0 || data.masteredSurahs[0] is int) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidFriendItem(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.name is string && data.name.size() >= 1 && data.name.size() <= 60 &&
+             data.emoji is string && data.emoji.size() >= 1 && data.emoji.size() <= 24 &&
+             (!('roleTag' in data) || (data.roleTag is string && data.roleTag.size() <= 60)) &&
+             (!('note' in data) || (data.note is string && data.note.size() <= 200)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidDroneChatMessage(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.sender is string && data.sender in ['user', 'drone'] &&
+             data.text is string && data.text.size() >= 1 && data.text.size() <= 4000 &&
+             (!('droneMode' in data) || (data.droneMode is string && data.droneMode.size() <= 60)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    match /users/{userId} {
+      allow get, list: if isSignedIn() && request.auth.uid == userId;
+
+      allow create: if isSignedIn() &&
+                       request.auth.uid == userId &&
+                       isValidId(userId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'displayName', 'screenTheme',
+                         'brioRgbIndex', 'droneModeIndex', 'loveCounter',
+                         'masteredSurahs', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'displayName', 'email',
+                         'bioNickname', 'bioSchool', 'bioHobbies',
+                         'bioFavoriteColors', 'bioDevice', 'bioFoodDrink', 'bioMotto',
+                         'screenTheme', 'brioRgbIndex', 'droneModeIndex',
+                         'loveCounter', 'masteredSurahs', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidUserProfile(incoming(), userId);
+
+      allow update: if isSignedIn() &&
+                       request.auth.uid == userId &&
+                       isValidId(userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidUserProfile(incoming(), userId) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'displayName', 'email',
+                         'bioNickname', 'bioSchool', 'bioHobbies',
+                         'bioFavoriteColors', 'bioDevice', 'bioFoodDrink', 'bioMotto',
+                         'screenTheme', 'brioRgbIndex', 'droneModeIndex',
+                         'loveCounter', 'masteredSurahs', 'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() && request.auth.uid == userId && isValidId(userId);
+
+      match /friends/{friendId} {
+        allow list: if isSignedIn() && request.auth.uid == userId;
+        allow get, delete: if isSignedIn() && request.auth.uid == userId && isValidId(friendId);
+
+        allow create: if isSignedIn() &&
+                         request.auth.uid == userId &&
+                         isValidId(friendId) &&
+                         incoming().keys().hasAll(['userId', 'name', 'emoji', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'name', 'emoji', 'roleTag', 'note', 'createdAt', 'updatedAt']) &&
+                         isValidFriendItem(incoming(), userId);
+
+        allow update: if isSignedIn() &&
+                         request.auth.uid == userId &&
+                         isValidId(friendId) &&
+                         incoming().userId == existing().userId &&
+                         incoming().createdAt == existing().createdAt &&
+                         isValidFriendItem(incoming(), userId) &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'name', 'emoji', 'roleTag', 'note', 'updatedAt'
+                         ]);
+      }
+
+      match /droneChats/{messageId} {
+        allow list: if isSignedIn() && request.auth.uid == userId;
+        allow get, delete: if isSignedIn() && request.auth.uid == userId && isValidId(messageId);
+
+        allow create: if isSignedIn() &&
+                         request.auth.uid == userId &&
+                         isValidId(messageId) &&
+                         incoming().keys().hasAll(['userId', 'sender', 'text', 'createdAt']) &&
+                         incoming().keys().hasOnly(['userId', 'sender', 'text', 'droneMode', 'createdAt']) &&
+                         isValidDroneChatMessage(incoming(), userId);
+
+        allow update: if false;
+      }
+    }
+  }
+}

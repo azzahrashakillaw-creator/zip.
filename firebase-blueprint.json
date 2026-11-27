@@ -1,0 +1,85 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Cloud-synced user profile, editable biodata, theme preference, and progress for multi-device login.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Authenticated Firebase UID" },
+        "displayName": { "type": "string", "description": "Google account display name" },
+        "email": { "type": "string", "description": "Google account email (owner-only PII)" },
+        "bioNickname": { "type": "string", "description": "User nickname in biodata" },
+        "bioSchool": { "type": "string", "description": "School or class info" },
+        "bioHobbies": { "type": "string", "description": "Hobbies and favorites" },
+        "bioFavoriteColors": { "type": "string", "description": "Favorite colors" },
+        "bioDevice": { "type": "string", "description": "Phone or gadget info" },
+        "bioFoodDrink": { "type": "string", "description": "Favorite food and drinks" },
+        "bioMotto": { "type": "string", "description": "Personal motto or quote" },
+        "screenTheme": {
+          "type": "string",
+          "enum": ["TERANG", "GELAP", "FRUTIG_JUMINOCORE", "WALLPAPER_25_SURAT"],
+          "description": "Selected screen appearance theme"
+        },
+        "brioRgbIndex": { "type": "integer", "description": "Selected Brio LCD RGB preset index" },
+        "droneModeIndex": { "type": "integer", "description": "Selected Drone Tikar mode index" },
+        "loveCounter": { "type": "integer", "description": "Reaction love counter" },
+        "masteredSurahs": { "type": "array", "description": "List of mastered surah numbers (1..24)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "screenTheme",
+        "brioRgbIndex",
+        "droneModeIndex",
+        "loveCounter",
+        "masteredSurahs",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FriendItem": {
+      "title": "FriendItem",
+      "description": "A user-added friend synced across devices.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase UID" },
+        "name": { "type": "string", "description": "Friend name" },
+        "emoji": { "type": "string", "description": "Friend avatar emoji" },
+        "roleTag": { "type": "string", "description": "Optional role or label tag" },
+        "note": { "type": "string", "description": "Optional fun note about friend" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["userId", "name", "emoji", "createdAt", "updatedAt"]
+    },
+    "DroneChatMessage": {
+      "title": "DroneChatMessage",
+      "description": "A chat message between the user and Drone Tikar AI companion.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase UID" },
+        "sender": { "type": "string", "enum": ["user", "drone"], "description": "Message author" },
+        "text": { "type": "string", "description": "Message text content" },
+        "droneMode": { "type": "string", "description": "Active Drone Tikar mode when sent" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" }
+      },
+      "required": ["userId", "sender", "text", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user cloud profile, editable biodata, theme settings, and synced progress."
+    },
+    "/users/{userId}/friends/{friendId}": {
+      "schema": { "$ref": "#/entities/FriendItem" },
+      "description": "User's custom friends list synced across devices."
+    },
+    "/users/{userId}/droneChats/{messageId}": {
+      "schema": { "$ref": "#/entities/DroneChatMessage" },
+      "description": "Chat messages with Drone Tikar synced across devices."
+    }
+  }
+}

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".widget.SmiskiWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_smiski_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_smiski" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.MahkotaWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_mahkota_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_mahkota" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.GelembungWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_gelembung_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_gelembung" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.PelangiWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_pelangi_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_pelangi" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.DroneTikarMediumWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_drone_medium_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_drone_medium" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.DroneTikarPanjangWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_drone_panjang_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_drone_panjang" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.MametchiMediumWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_mametchi_medium_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_mametchi_medium" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.MametchiPanjangWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_mametchi_panjang_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_mametchi_panjang" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.HafalankuMediumWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_hafalanku_medium_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_hafalanku_medium" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.HafalankuPanjangWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_hafalanku_panjang_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_hafalanku_panjang" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.FotoKustomMediumWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_foto_medium_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_foto_medium" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.FotoKustomPanjangWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_foto_panjang_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_foto_panjang" />
+        </receiver>
+    </application>
+
+</manifest>

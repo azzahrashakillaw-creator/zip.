@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Ketua Shakilla</string>
+    <string name="login_subtitle">Markas Juminocore x Frutiger Aero</string>
+    <string name="login_google_button">Login dengan Google</string>
+    <string name="tab_biodata">Biodata</string>
+    <string name="tab_teman">Teman</string>
+    <string name="tab_games">Games</string>
+    <string name="tab_drone_chat">Drone Tikar</string>
+    <string name="tab_setelan">Setelan</string>
+    <string name="widget_picture_desc">Gambar widget Ketua Shakilla</string>
+    <string name="widget_cycle_label">Ganti 🎨</string>
+    <string name="widget_smiski_label">Smiski 🧚‍♀️</string>
+    <string name="widget_smiski_desc">Widget gambar Smiski glow-in-the-dark Ketua Shakilla</string>
+    <string name="widget_mahkota_label">Mahkota 👑</string>
+    <string name="widget_mahkota_desc">Widget gambar Mahkota emas Sultan Ketua Shakilla</string>
+    <string name="widget_gelembung_label">Gelembung 🫧</string>
+    <string name="widget_gelembung_desc">Widget gambar Gelembung kaca Frutiger Aero</string>
+    <string name="widget_pelangi_label">Pelangi 🌈</string>
+    <string name="widget_pelangi_desc">Widget gambar Pelangi pastel Juminocore</string>
+    <string name="widget_drone_desc">Widget Drone Tikar terbang &amp; selam Palung Mariana 11KM</string>
+    <string name="widget_drone_medium_label">Drone Tikar (Medium) 🚁</string>
+    <string name="widget_drone_medium_desc">Widget ukuran Medium untuk mode &amp; tim Drone Tikar</string>
+    <string name="widget_drone_panjang_label">Drone Tikar (Panjang) 🚁</string>
+    <string name="widget_drone_panjang_desc">Widget lebar Panjang untuk mode &amp; tim Drone Tikar</string>
+    <string name="widget_mametchi_medium_label">Mametchi (Medium) 💛</string>
+    <string name="widget_mametchi_medium_desc">Widget ukuran Medium karakter Tamagotchi Mametchi</string>
+    <string name="widget_mametchi_panjang_label">Mametchi (Panjang) 💛</string>
+    <string name="widget_mametchi_panjang_desc">Widget lebar Panjang karakter Tamagotchi Mametchi Bandai</string>
+    <string name="widget_hafalanku_medium_label">Hafalanku (Medium) 📖</string>
+    <string name="widget_hafalanku_medium_desc">Widget ukuran Medium progress hafalan 25 Surat Ketua Shakilla</string>
+    <string name="widget_hafalanku_panjang_label">Hafalanku (Panjang) 📖</string>
+    <string name="widget_hafalanku_panjang_desc">Widget lebar Panjang progress hafalan 25 Surat Ketua Shakilla</string>
+    <string name="widget_foto_medium_label">Foto Kustom (Medium) 📸</string>
+    <string name="widget_foto_medium_desc">Widget ukuran Medium untuk foto kustom dari Kamera &amp; Galeri</string>
+    <string name="widget_foto_panjang_label">Foto Kustom (Panjang) 📸</string>
+    <string name="widget_foto_panjang_desc">Widget lebar Panjang untuk foto kustom dari Kamera &amp; Galeri</string>
+</resources>

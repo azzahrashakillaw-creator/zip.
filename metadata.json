@@ -1,0 +1,6 @@
+{
+  "name": "Ketua Shakilla",
+  "description": "Aplikasi biodata Juminocore x Frutiger Aero Ketua Shakilla, lengkap dengan garasi 6 mobil sultan, hafalan 24 surat, tim Drone Tikar, dan 29 teman Kelas 2A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

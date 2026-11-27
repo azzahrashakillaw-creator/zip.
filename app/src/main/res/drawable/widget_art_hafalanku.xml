@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Warm Golden Halo -->
+    <path
+        android:fillColor="#44FDE047"
+        android:pathData="M60,14 A36,36 0 1,1 59.9,14 Z" />
+
+    <!-- Asy-Syams Sun Above the Book -->
+    <path
+        android:fillColor="#FFFDE047"
+        android:strokeColor="#FFF59E0B"
+        android:strokeWidth="2"
+        android:pathData="M60,18 A13,13 0 1,1 59.9,18 Z" />
+    <path
+        android:strokeColor="#FFFDE047"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M60,10 L60,14 M42,20 L45,23 M78,20 L75,23 M38,32 L43,32 M82,32 L77,32" />
+
+    <!-- Golden Book Cover -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M16,52 L104,52 C106,52 108,54 108,56 L108,98 C108,100 106,102 104,102 L16,102 C14,102 12,100 12,98 L12,56 C12,54 14,52 16,52 Z" />
+
+    <!-- Left Open Page -->
+    <path
+        android:fillColor="#FFFFFBEB"
+        android:strokeColor="#FFD97706"
+        android:strokeWidth="1.5"
+        android:pathData="M18,50 C34,44 50,48 60,55 L60,96 C48,91 32,89 18,94 Z" />
+
+    <!-- Right Open Page -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFD97706"
+        android:strokeWidth="1.5"
+        android:pathData="M102,50 C86,44 70,48 60,55 L60,96 C72,91 88,89 102,94 Z" />
+
+    <!-- Emerald Lines on Pages -->
+    <path
+        android:strokeColor="#FF059669"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M25,60 L51,62 M25,70 L51,72 M25,80 L51,82 M69,62 L95,60 M69,72 L95,70 M69,82 L95,80" />
+
+    <!-- Clover Ribbon Bookmark -->
+    <path
+        android:fillColor="#FF10B981"
+        android:pathData="M56,95 L64,95 L64,112 L60,107 L56,112 Z" />
+
+    <!-- Sparkle Stars -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,26 L26,31 L31,33 L26,35 L24,40 L22,35 L17,33 L22,31 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M96,26 L98,31 L103,33 L98,35 L96,40 L94,35 L89,33 L94,31 Z" />
+</vector>

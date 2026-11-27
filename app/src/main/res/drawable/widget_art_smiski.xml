@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Glow aura -->
+    <path
+        android:fillColor="#44CCF96E"
+        android:pathData="M60,18 A42,42 0 1,1 59.9,18 Z" />
+    <path
+        android:fillColor="#55E4FF9E"
+        android:pathData="M60,28 A32,32 0 1,1 59.9,28 Z" />
+
+    <!-- Cute Smiski body -->
+    <path
+        android:fillColor="#B8EF5C"
+        android:pathData="M38,66 C38,54 82,54 82,66 L84,104 C84,109 36,109 36,104 Z" />
+
+    <!-- Little peeking arms -->
+    <path
+        android:fillColor="#CCF96E"
+        android:pathData="M26,72 C24,62 36,60 40,68 L41,84 C36,88 28,84 26,72 Z" />
+    <path
+        android:fillColor="#CCF96E"
+        android:pathData="M94,72 C96,62 84,60 80,68 L79,84 C84,88 92,84 94,72 Z" />
+
+    <!-- Round Smiski head -->
+    <path
+        android:fillColor="#D4FC79"
+        android:pathData="M60,25 C75,25 85,36 85,49 C85,62 75,71 60,71 C45,71 35,62 35,49 C35,36 45,25 60,25 Z" />
+
+    <!-- Highlight on head -->
+    <path
+        android:fillColor="#88FFFFFF"
+        android:pathData="M48,33 C52,30 58,31 59,35 C60,39 54,42 49,40 C45,38 45,35 48,33 Z" />
+
+    <!-- Cute eyes -->
+    <path
+        android:fillColor="#1A3A24"
+        android:pathData="M49,47 A3.2,3.2 0 1,1 48.9,47 Z" />
+    <path
+        android:fillColor="#1A3A24"
+        android:pathData="M71,47 A3.2,3.2 0 1,1 70.9,47 Z" />
+
+    <!-- Pink rosy cheeks -->
+    <path
+        android:fillColor="#88FF6EB4"
+        android:pathData="M42,53 A4,2.8 0 1,1 41.9,53 Z" />
+    <path
+        android:fillColor="#88FF6EB4"
+        android:pathData="M78,53 A4,2.8 0 1,1 77.9,53 Z" />
+
+    <!-- Tiny smile -->
+    <path
+        android:strokeColor="#1A3A24"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M56,54 Q60,58 64,54" />
+
+    <!-- Sparkle stars -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,26 L26,32 L32,34 L26,36 L24,42 L22,36 L16,34 L22,32 Z" />
+    <path
+        android:fillColor="#FFE4FF9E"
+        android:pathData="M96,22 L97.5,26.5 L102,28 L97.5,29.5 L96,34 L94.5,29.5 L90,28 L94.5,26.5 Z" />
+</vector>

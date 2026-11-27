@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Large main Frutiger Aero glass bubble -->
+    <path
+        android:fillColor="#447DD3FC"
+        android:strokeColor="#EEFFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M50,20 A30,30 0 1,1 49.9,20 Z" />
+    <!-- Iridescent inner pink/mint rim -->
+    <path
+        android:strokeColor="#88FF85C0"
+        android:strokeWidth="2.5"
+        android:pathData="M30,66 A26,26 0 0,0 70,66" />
+    <!-- Specular shine on main bubble -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M34,32 C38,26 48,25 51,29 C53,32 45,38 39,42 C34,44 31,37 34,32 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M66,64 A4,4 0 1,1 65.9,64 Z" />
+
+    <!-- Second pink-tinted bubble -->
+    <path
+        android:fillColor="#55F472B6"
+        android:strokeColor="#EEFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M84,56 A20,20 0 1,1 83.9,56 Z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M73,64 C76,60 82,59 84,62 C85,64 80,68 76,69 C73,70 71,67 73,64 Z" />
+
+    <!-- Third mint-green bubble -->
+    <path
+        android:fillColor="#554ADE80"
+        android:strokeColor="#EEFFFFFF"
+        android:strokeWidth="2.2"
+        android:pathData="M34,78 A15,15 0 1,1 33.9,78 Z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M26,84 C28,81 32,80 34,82 C35,84 31,87 28,88 C26,88 24,86 26,84 Z" />
+
+    <!-- Small floating top bubble -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M88,22 A10,10 0 1,1 87.9,22 Z" />
+    <path
+        android:fillColor="#EEFFFFFF"
+        android:pathData="M83,26 A3,3 0 1,1 82.9,26 Z" />
+</vector>

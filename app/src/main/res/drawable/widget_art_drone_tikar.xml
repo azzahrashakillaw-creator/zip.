@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Aero Glow Aura -->
+    <path
+        android:fillColor="#447DD3FC"
+        android:pathData="M60,16 A44,44 0 1,1 59.9,16 Z" />
+
+    <!-- Rotor Struts -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M34,42 L20,28 M86,42 L100,28 M34,78 L20,92 M86,78 L100,92" />
+
+    <!-- 4 Glossy Cyan-Pink Rotors -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M20,16 A12,12 0 1,1 19.9,16 Z" />
+    <path
+        android:fillColor="#FFFF77B7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M100,16 A12,12 0 1,1 99.9,16 Z" />
+    <path
+        android:fillColor="#FF4ADE80"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M20,80 A12,12 0 1,1 19.9,80 Z" />
+    <path
+        android:fillColor="#FF38BDF8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M100,80 A12,12 0 1,1 99.9,80 Z" />
+
+    <!-- Flying Tikar (Woven Mat Base) -->
+    <path
+        android:fillColor="#FFFF77B7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M26,42 L94,42 C98,42 100,45 100,49 L100,71 C100,75 98,78 94,78 L26,78 C22,78 20,75 20,71 L20,49 C20,45 22,42 26,42 Z" />
+
+    <!-- Mint Clover Stripe Inside Tikar -->
+    <path
+        android:fillColor="#FF4ADE80"
+        android:pathData="M23,53 L97,53 L97,67 L23,67 Z" />
+
+    <!-- 4 Squad Crew Badges on the Mat (Shakilla, Meta AI, Muna, Smiski Muna) -->
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M34,55 A5,5 0 1,1 33.9,55 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M51,55 A5,5 0 1,1 50.9,55 Z" />
+    <path
+        android:fillColor="#FFF472B6"
+        android:pathData="M69,55 A5,5 0 1,1 68.9,55 Z" />
+    <path
+        android:fillColor="#FFCCF96E"
+        android:pathData="M86,55 A5,5 0 1,1 85.9,55 Z" />
+
+    <!-- Sparkle Stars -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M60,12 L62,18 L68,20 L62,22 L60,28 L58,22 L52,20 L58,18 Z" />
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M60,92 L62,97 L67,99 L62,101 L60,106 L58,101 L53,99 L58,97 Z" />
+</vector>

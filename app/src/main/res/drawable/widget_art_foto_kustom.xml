@@ -1,0 +1,57 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Glossy Pink Aura -->
+    <path
+        android:fillColor="#44FFFFFF"
+        android:pathData="M60,14 A44,44 0 1,1 59.9,14 Z" />
+
+    <!-- Camera Top Viewfinder Bump -->
+    <path
+        android:fillColor="#FFFF77B7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M40,26 L80,26 L86,38 L34,38 Z" />
+
+    <!-- Flash Button -->
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M24,30 L34,30 L34,38 L24,38 Z" />
+
+    <!-- Camera Body -->
+    <path
+        android:fillColor="#FFEC4899"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M22,36 L98,36 C103,36 106,39 106,44 L106,90 C106,95 103,98 98,98 L22,98 C17,98 14,95 14,90 L14,44 C14,39 17,36 22,36 Z" />
+
+    <!-- Frutiger Aero Mint Strip -->
+    <path
+        android:fillColor="#FF4ADE80"
+        android:pathData="M15,44 L105,44 L105,52 L15,52 Z" />
+
+    <!-- Outer Lens Ring -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M60,44 A24,24 0 1,1 59.9,44 Z" />
+
+    <!-- Inner Aero Blue Lens -->
+    <path
+        android:fillColor="#FF0284C7"
+        android:pathData="M60,50 A18,18 0 1,1 59.9,50 Z" />
+
+    <!-- Glass Reflection -->
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M53,55 A6,6 0 1,1 52.9,55 Z" />
+
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M90,46 A4,4 0 1,1 89.9,46 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M96,18 L98,23 L103,25 L98,27 L96,32 L94,27 L89,25 L94,23 Z" />
+</vector>
